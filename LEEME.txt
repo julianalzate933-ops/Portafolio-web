@@ -1,0 +1,74 @@
+LEEME.txt
+ PORTAFOLIO WEB – CONSULTA DE PROYECTOS
+
+ 1. Descripción del portafolio web
+
+Portafolio web personal desarrollado para presentar mi perfil, formación, habilidades técnicas y proyectos de desarrollo de software.
+
+ 2. Parámetros enviados mediante GET
+
+http://127.0.0.1:5500/Portafolio%20web/revision.html?proyecto=divine-glow&tema=bases-de-datos&interes=funcionalidades
+
+ 3. Origen de los datos
+
+- proyecto: control SELECT, permite seleccionar el proyecto.
+- tema: control RADIO, permite elegir un tema de interés.
+- interés: control CHECKBOX, permite seleccionar opciones adicionales.
+
+El símbolo `\\\&` separa los parámetros de la URL.
+
+ 4. Funcionamiento de POST
+
+Los datos viajan en el cuerpo de la solicitud HTTP y no aparecen en la URL. Para almacenarlos, un servidor debe recibirlos, validarlos y guardarlos en una base de datos o archivo.
+
+ 5. Confirmación de envío
+
+La página `revision.html` muestra un mensaje de confirmación y permite regresar al portafolio o realizar otra consulta.
+
+ 6. Pruebas de funcionamiento
+
+   Prueba 1. Envío del formulario
+
+Seleccionar un proyecto, un tema y opciones adicionales. Después, enviar el formulario.
+
+   Prueba 2. Verificación de GET
+
+Comprobar que los valores seleccionados aparecen en la dirección URL.
+
+   Prueba 3. Confirmación
+
+Verificar que se muestra correctamente la página `revision.html`.
+
+   Prueba 4. Validación
+
+Intentar enviar el formulario sin completar los campos obligatorios y comprobar que el navegador impide el envío.
+
+ 7. Evidencias de funcionamiento
+
+Evidencia 1
+
+Formulario completo.png
+
+Evidencia 2
+
+Url,png
+
+Evidencia 3
+
+Confirmacion.png
+
+Evidencia 4
+
+Validacion.png
+
+  8. Tecnologías utilizadas
+
+- HTML5: estructura y contenido del sitio.
+- CSS3: diseño y presentación visual.
+- Formularios HTML: captura y envío de información.
+
+  9. Funcionamiento del sitio
+
+El proyecto funciona como un sitio web estático desarrollado con HTML y CSS. No requiere conexión a una base de datos ni procesamiento en un servidor.
+
+La página de confirmación muestra un mensaje informativo, pero no almacena ni verifica los datos recibidos.
