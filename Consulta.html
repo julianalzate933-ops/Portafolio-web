@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de proyectos</title>
+</head>
+<style>
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #999090;
+        margin: 15px;
+        padding: 25px;
+    }
+    h1 {
+        color: #000000;
+        text-align: center;
+    }
+
+</style>
+
+<body>
+
+    <h1><b>Consulta de tu proyecto de interés</b></h1>
+
+    <form action="revision.html" method="get">
+
+        <label for="proyecto-elegido">Proyecto (obligatorio)</label>
+
+        <select name="proyecto" id="proyecto-elegido" required>
+            <option value="">Elige un proyecto</option>
+            <option value="divine-glow">Catálogo virtual de maquillaje - Divine Glow</option>
+            <option value="api-restaurante">API REST - Menú para restaurante</option>
+        </select>
+
+        <fieldset>
+            <legend>Tema de interés (obligatorio)</legend>
+
+            <label>
+                <input type="radio" name="tema" value="desarrollo-web" required>
+                Desarrollo web
+            </label>
+
+            <label>
+                <input type="radio" name="tema" value="bases-de-datos">
+                Bases de datos
+            </label>
+
+            <label>
+                <input type="radio" name="tema" value="diseno-interfaces">
+                Diseño de interfaces
+            </label>
+
+            <label>
+                <input type="radio" name="tema" value="api-rest">
+                Desarrollo de API REST
+            </label>
+
+            <label>
+                <input type="radio" name="tema" value="automatizacion">
+                Automatización de procesos
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Información adicional (opcional)</legend>
+
+            <label>
+                <input type="checkbox" name="interes" value="funcionalidades">
+                Funcionalidades del proyecto
+            </label>
+
+            <label>
+                <input type="checkbox" name="interes" value="tecnologias">
+                Tecnologías utilizadas
+            </label>
+
+            <label>
+                <input type="checkbox" name="interes" value="desarrollo">
+                Proceso de desarrollo
+            </label>
+        </fieldset>
+
+        <button type="submit">ENVIAR</button>
+
+    </form>
+
+</body>
+</html>
